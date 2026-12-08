@@ -20,6 +20,12 @@
   "screenshots": [],
   "releases": [
     {
+      "version": "0.2.2",
+      "source": "https://github.com/mooner1022/starlight-kakaodb/releases/download/v0.2.2/kakaodb-0.2.2.slp",
+      "releasedAt": "2026-12-08T03:05:31Z",
+      "changelog": "- 최신 카카오톡에서 방장·부방장이 메시지를 가려도 onKakaoMessageHidden이 호출되지 않던 문제를 고쳤어요\n- onKakaoFeed에서 이 피드의 feedType이 UNKNOWN 대신 MESSAGE_COVERED예요 (feedTypeCode는 그대로 26)\n- 플러그인이 모르는 피드가 오면 로그에 경고를 남기고, 필드를 읽지 못한 피드도 onKakaoFeed로 전달해요"
+    },
+    {
       "version": "0.2.1",
       "source": "https://github.com/mooner1022/starlight-kakaodb/releases/download/v0.2.1/kakaodb-0.2.1.slp",
       "releasedAt": "2026-11-25T17:54:40Z",
